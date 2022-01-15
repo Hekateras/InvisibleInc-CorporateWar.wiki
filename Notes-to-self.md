@@ -1,0 +1,1 @@
+Discord discussion on HQ raid mission (starts a little above linked post): https://discord.com/channels/313015356052471828/388742717234216960/931304271541043240
